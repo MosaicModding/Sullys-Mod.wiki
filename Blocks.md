@@ -15,4 +15,21 @@ The `Raw Jade` Item can also be polished to a regular `Jade` Item. <br/>
 To polish `Raw Jade` you have to shift-right-click the Grindstone while holding `Raw Jade` in your Hand.
 
 ## Jade [Item]
-The `Jade` Item can be used in a Brewingstand to create `Potions of Luck`
+`Jade` can be used to craft a `Block of Jade`, which can then be used to craft 6 decoration Blocks. <br/>
+Those blocks can be crafted like this: <br/>
+• `2x Block of Jade` ---> `Jade Pillar` <br/>
+• `4x Block of Jade` ---> `4x Jade Bricks` ---> `4x Jade Tiles` ---> `4x Small Jade Bricks` ---> `4x Jade Shingles` <br/>
+All of these block have a Stair and Slab Variant. <br/>
+Another decoration block, the `Chiseled Jade`, is crafted like this: <br/>
+`2x Jade Brick Slabs` ---> `Chiseled Jade`<br/>
+And the `Jade Totem` is crafted using `8x Jade Shingles`.
+There also is a special version of this Totem, which is the 
+
+The `Jade` Item can be used in a Brewingstand to create a `Potion of Luck`
+
+### Potion of Luck & Bad Luck
+A `Potion of Luck` is made by combinding an `Awkward Potion` and `Jade` in a Brewingstand, this Potion applies the `Luck` Effect to the Player <br/>
+The counterpart a `Potion of Badluck` is made by combinding a `Potion of Luck` with a `Fermented Spider Eye` in a Brewingstand, this Potion applies the `Badluck` Effect to the Player
+
+## Totem Flinger
+fjdf
