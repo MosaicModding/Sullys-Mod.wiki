@@ -23,13 +23,16 @@ All of these block have a Stair and Slab Variant. <br/>
 Another decoration block, the `Chiseled Jade`, is crafted like this: <br/>
 `2x Jade Brick Slabs` ---> `Chiseled Jade`<br/>
 And the `Jade Totem` is crafted using `8x Jade Shingles`.
-There also is a special version of this Totem, which is the [Flinger Totem](https://github.com/Uraneptus/Sullys-Mod/wiki/Blocks#flinger-totem)
+There also is a special version of this Totem, which is the [Flinger Totem](https://github.com/Uraneptus/Sullys-Mod/wiki/Blocks#flinger-totem).
+
+All of these Jade Blocks, except for the Flinger Totem, let Projectiles bounce off of them. <br/>
+Here a little demonstration: [Jade ricochet feature](https://youtu.be/0sFaHPPCQfQ)
 
 The `Jade` Item can be used in a Brewingstand to create a `Potion of Luck`
 
 ### Potion of Luck & Bad Luck
-A `Potion of Luck` is made by combinding an `Awkward Potion` and `Jade` in a Brewingstand, this Potion applies the `Luck` Effect to the Player <br/>
-The counterpart a `Potion of Badluck` is made by combinding a `Potion of Luck` with a `Fermented Spider Eye` in a Brewingstand, this Potion applies the `Badluck` Effect to the Player
+A `Potion of Luck` is made by combinding an `Awkward Potion` and `Jade` in a Brewingstand, this Potion applies the `Luck` Effect to the Player. <br/>
+The counterpart a `Potion of Badluck` is made by combinding a `Potion of Luck` with a `Fermented Spider Eye` in a Brewingstand, this Potion applies the `Badluck` Effect to the Player.
 
 ## Flinger Totem
-fjdf
+...
