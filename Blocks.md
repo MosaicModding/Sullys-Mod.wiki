@@ -15,3 +15,4 @@ The `Raw Jade` Item can also be polished to a regular `Jade` Item. <br/>
 To polish `Raw Jade` you have to shift-right-click the Grindstone while holding `Raw Jade` in your Hand.
 
 ## Jade [Item]
+The `Jade` Item can be used in a Brewingstand to create `Potions of Luck`
