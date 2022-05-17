@@ -2,7 +2,7 @@
 
 # Sully's Mod
 
-[soon]
+Sully's Mod aims to add interesting features while still keeping a vanilla feeling
 
 ## Table of Contents
 • [Entities](https://github.com/Uraneptus/Sullys-Mod/wiki/Entities) <br/>
