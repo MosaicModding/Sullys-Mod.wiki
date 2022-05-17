@@ -1,1 +1,3 @@
-Welcome to the Sullys-Mod wiki!
+![](https://i.imgur.com/XcbaxZL.png)
+
+# Sully's Mod
