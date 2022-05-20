@@ -37,4 +37,4 @@ The counterpart a `Potion of Badluck` is made by combinding a `Potion of Luck` w
 ## Flinger Totem
 When a Projectile is fired at the `Flinger Totem` on any side except for the front, the Projectile will shoot out of the front side of the block at the same velocity it was initially fired at the Totem
 
-# ![](https://i.imgur.com/Iys5AvY.png) Copper Buttons
+# ![](https://i.imgur.com/JpBHbOx.png) Copper Buttons
