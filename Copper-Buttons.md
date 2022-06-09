@@ -1,4 +1,4 @@
-# ![](https://i.imgur.com/JpBHbOx.png) Copper Buttons
+# Copper Buttons
 `Copper Buttons` can be crafted with `1x Cut Copper Block` of any type and can be waxed just like in Vanilla.
 
 ## Pulse Lengths
