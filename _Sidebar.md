@@ -1,15 +1,15 @@
-# [[Home|Home]]
+## [[Home|Home]]
 
-# Blocks
+## Blocks
 • [[Copper Buttons|Copper Buttons]] <br/>
 • [[Jade|jade]] <br/>
 
-# Entities
+## Entities
 • [[Lanternfish|Lanternfish]] <br/>
 • [[Tortoise|Tortoise]] <br/>
 
-# Other
+## Other
 • [[Potions|Potions]] <br/>
 
-# Integration & Compatibility
+## Integration & Compatibility
 • [[Tags|Tags]] <br/>
