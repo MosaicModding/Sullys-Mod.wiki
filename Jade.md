@@ -28,8 +28,10 @@ Another decoration block, the `Chiseled Jade`, is crafted like this: <br/>
 And the `Jade Totem` is crafted using `8x Jade Shingles`.
 There also is a special version of this Totem, which is the [Flinger Totem](https://github.com/Uraneptus/Sullys-Mod/wiki/Blocks#flinger-totem).
 
-All of these Jade Blocks, except for the Flinger Totem, let Projectiles bounce off of them. <br/>
-Here a little demonstration: [Jade ricochet feature](https://youtu.be/0sFaHPPCQfQ)
+All of these Jade Blocks, except for the [Flinger Totem](https://github.com/Uraneptus/Sullys-Mod/wiki/Blocks#flinger-totem), have projectiles bounce off of them. <br/>
+If the Jade Blocks are hit on the top or bottom side, the projectile will bounce forward and if they are hit on any of the other sides, the projectile will bounce back to where it was launched from. <br/>
+The Projectile does always bounce with a fix velocity of `0.5` (This will change in the Future) <br/>
+Here a little demonstration of the Feature: [Jade ricochet feature](https://youtu.be/2qFY4Ay-mxw)
 
 The `Jade` Item can be used in a Brewingstand to create a `Potion of Luck`
 
