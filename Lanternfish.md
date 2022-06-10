@@ -1,7 +1,7 @@
 | <center> **Lanternfish** </center> |
 | ------------------------------------- |
 | <p align="center"><img src="https://i.imgur.com/bQPgFal.png"></p> |
-| **Health Points:** ![](https://i.imgur.com/g8QXngL.png)![](https://i.imgur.com/MMKtzUf.png) |
+| **Health Points:** 3 (![](https://i.imgur.com/g8QXngL.png)![](https://i.imgur.com/MMKtzUf.png)) |
 | **Behavior:** Passive |
 
 The `Lanternfish` is a new Mob that spawns in any biome except `Lush Caves` below height `4` <br/>
