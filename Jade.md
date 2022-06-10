@@ -36,4 +36,5 @@ Here a little demonstration of the Feature: [Jade ricochet feature](https://yout
 The `Jade` Item can be used in a Brewingstand to create a `Potion of Luck`
 
 ## Flinger Totem
-When a Projectile is fired at the `Flinger Totem` on any side except for the front, the Projectile will shoot out of the front side of the block at the same velocity it was initially fired at the Totem
+When a Projectile is fired at the `Flinger Totem` on any side except for the front, the Projectile will shoot out of the front side of the block at the same velocity it was initially fired at the Totem  <br/>
+Here is a showcase of this mechanic: [Flinger Totem](https://youtu.be/bQULq2axF9M)
