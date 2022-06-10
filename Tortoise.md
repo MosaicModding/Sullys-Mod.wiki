@@ -5,7 +5,9 @@
 | **Behavior:** Passive |
 
 The `Tortoise` is a new mob that spawns in the `Savanna` and any `Birch Forest`. <br/>
-It has the ability to hide in its shell under certain conditions. <br/>
+It moves very slowly with a movement speed of `0.275`. <br/>
+
+The `Tortoise` has the ability to hide in its shell under certain conditions. <br/>
 **Those conditions are:** <br/>
 _• They were recently hit_ <br/>
 _• They are next to an undead or pillager_ <br/>
@@ -13,6 +15,9 @@ _• They are in the middle of an active raid_ <br/>
 _• Something has recently sat upon their shell_ <br/>
 
 While the `Tortoise` is in its Shell it is immune to Projectiles, and takes `50%` less damage from other sources as well as taking `75%` less knockback. <br/>
+
 The `Tortoise` can be bred with `Apples`, `Melons`, `Glow Berries`, and `Sweet Berries`. <br/>
 After breeding the `Tortoise` will look for a place under a block of the `Leaves` Tag on a `Grass` or `Dirt` block to lay their eggs. <br/>
-The `Tortoise` can be ridden by the Player but cannot be controlled.
+
+The `Tortoise` can be ridden by the Player but cannot be controlled. <br/>
+On death the `Tortoise` drops nothing.<br/>
