@@ -10,3 +10,5 @@ On death the `Lanternfish` drops `Raw Lanternfish` and with a chance of `0.05` p
 
 ## Raw & Cooked Lanternfish
 `Raw Lanternfish` can be cooked in either the `Furnace`, `Smoker` or `Campfire` to get a `Cooked Lanternfish`, this will give the Player `0.35` experience. <br/>
+When the `Raw Lanternfish` is being eaten the Player will get `2` Nutrition and `0.1` Saturation points, when the `Cooked Lanternfish` is being eaten the Player will get `5` Nutrition and `0.6` Saturation points. <br/>
+Both variants will give the Player, with a probability of `0.1` percent the `Glowing` effect for `200` ticks.
