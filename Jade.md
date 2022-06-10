@@ -1,5 +1,8 @@
-# ![](https://i.imgur.com/Y9t5IFi.png) **Jade**
-Jade is a new Gem you can find in your Minecraft World
+| <center> **Jade** </center> |
+| ------------------------------------- |
+| <p align="center"><img src="https://i.imgur.com/r1t7tmF.gif"></p> |
+
+Jade is a new Ore you can find in your Minecraft World
 
 ## Jade Ore
 Jade Ore generates exclusively in Jungle biomes between Height `112` and `-16` and requires a Pickaxe of the Iron Tier or higher to be mined. <br/>
