@@ -14,5 +14,6 @@
 ### Mod Integration & Configurability
 • [[Tags|Tags]] <br/>
 • [[Recipes|Recipes]] <br/>
-• [[Jei|Jei]] <br/>
 • [[Config|Config]] <br/>
+• [[JEI|JEI]] <br/>
+• [[Other Mods|Other Mods]] <br/>
