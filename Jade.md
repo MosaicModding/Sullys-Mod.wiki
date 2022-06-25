@@ -6,34 +6,33 @@ Jade is a new Ore you can find in your Minecraft World
 
 ## Jade Ore
 Jade Ore generates exclusively in Jungle biomes between Height `112` and `-16` and requires a Pickaxe of the Iron Tier or higher to be mined. <br/>
-When mined it drops Raw Jade.
+When mined it drops Rough Jade.
 
-## Raw Jade [Item]
-`Raw Jade` can be used to craft a `Raw Jade Block`, which can then be used to craft 3 decoration blocks. <br/>
+## Rough Jade [Item]
+`Rough Jade` can be used to craft a `Rough Jade Block`, which can then be used to craft 3 decoration blocks. <br/>
 You can craft them like this: <br/>
-`4x Raw Jade Block` ---> `4x Raw Jade Bricks` ---> `4x Raw Jade Tiles` <br/>
-`Smooth Raw Jade` can be made by smelting a `Raw Jade Block` in a Furnace. <br/>
+`4x Rough Jade Block` ---> `4x Rough Jade Bricks` ---> `4x Rough Jade Tiles` <br/>
+`Smoothed Rough Jade` can be made by smelting a `Rough Jade Block` in a Furnace. <br/>
 All of these decoration block have a Stair and Slab Variant. <br/>
-The `Raw Jade` Item can also be polished to a regular `Jade` Item. <br/>
-To polish `Raw Jade` you have to shift-right-click the Grindstone while holding `Raw Jade` in your Hand.
+The `Rough Jade` Item can also be polished to a `Polished Jade` Item. <br/>
+To polish `Rough Jade` you have to right-click the Grindstone while holding `Rough Jade` in your Hand. When you shift-right-click the Grindstone while holding `Rough Jade` you will polish the whole stack. <br/>
+To indicate that the player has to use the Grindstone to convert `Rough Jade` to `Polished Jade`, particles will spawn around the Grindstone while the Player is holding the `Rough Jade` Item. This can be disabled in the Config
 
-## Jade [Item]
-`Jade` can be used to craft a `Block of Jade`, which can then be used to craft 6 decoration Blocks. <br/>
+## Polished Jade [Item]
+`Polished Jade` can be used to craft a `Block of Polished Jade`, which can then be used to craft 6 decoration Blocks. <br/>
 Those blocks can be crafted like this: <br/>
-• `2x Block of Jade` ---> `Jade Pillar` <br/>
-• `4x Block of Jade` ---> `4x Jade Bricks` ---> `4x Jade Tiles` ---> `4x Small Jade Bricks` ---> `4x Jade Shingles` <br/>
-All of these block have a Stair and Slab Variant. <br/>
-Another decoration block, the `Chiseled Jade`, is crafted like this: <br/>
-`2x Jade Brick Slabs` ---> `Chiseled Jade`<br/>
-And the `Jade Totem` is crafted using `8x Jade Shingles`.
+• `2x Block of Polished Jade` ---> `Polished Jade Pillar` <br/>
+• `4x Block of Polished Jade` ---> `4x Polished Jade Bricks` ---> `4x Polished Jade Tiles` ---> `4x Polished Small Jade Bricks` ---> `4x Polished Jade Shingles` <br/>
+All of these blocks have a Stair and Slab Variant. <br/>
+Another decoration block, the `Polished Chiseled Jade`, is crafted like this: <br/>
+`2x Polished Jade Brick Slabs` ---> `Polished Chiseled Jade`<br/>
+And the `Jade Totem` is crafted using `8x Polished Jade Shingles`.
 There also is a special version of this Totem, which is the [Flinger Totem](https://github.com/Uraneptus/Sullys-Mod/wiki/Blocks#flinger-totem).
 
-All of these Jade Blocks, except for the [Flinger Totem](https://github.com/Uraneptus/Sullys-Mod/wiki/Blocks#flinger-totem), have projectiles bounce off of them. <br/>
-If the Jade Blocks are hit on the top or bottom side, the projectile will bounce forward and if they are hit on any of the other sides, the projectile will bounce back to where it was launched from. <br/>
+All of these Polished Jade Blocks, except for the [Flinger Totem](https://github.com/Uraneptus/Sullys-Mod/wiki/Blocks#flinger-totem), have projectiles bounce off of them depending on the initial angle they were launched. <br/>
 The Projectile does always bounce with a fix velocity of `0.5` (This will change in the Future) <br/>
-Here a little demonstration of the Feature: [Jade ricochet feature](https://youtu.be/2qFY4Ay-mxw)
 
-The `Jade` Item can be used in a Brewingstand to create a `Potion of Luck`
+The `Polished Jade` Item can be used in a Brewingstand to create a `Potion of Luck`
 
 ## Flinger Totem
 When a Projectile is fired at the `Flinger Totem` on any side except for the front, the Projectile will shoot out of the front side of the block at the same velocity it was initially fired at the Totem  <br/>
