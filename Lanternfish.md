@@ -4,7 +4,7 @@
 | **Health Points:** 3 (![](https://i.imgur.com/g8QXngL.png)![](https://i.imgur.com/MMKtzUf.png)) |
 | **Behavior:** Passive |
 
-The `Lanternfish` is a new Mob that spawns in any biome except `Lush Caves` below height `4` <br/>
+The `Lanternfish` is a new Mob that spawns in any biome except `Lush Caves` below height `16` <br/>
 It tries to avoid light and glows. When the `Lanternfish` is hurt it will stop glowing for a few seconds. <br/>
 On death the `Lanternfish` drops `Raw Lanternfish` and with a chance of `0.05` percent `Bonemeal`. <br/>
 
