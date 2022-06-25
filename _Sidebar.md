@@ -13,3 +13,4 @@
 
 ### Integration & Compatibility
 • [[Tags|Tags]] <br/>
+• [[Recipes|Recipes]] <br/>
