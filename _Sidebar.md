@@ -11,6 +11,8 @@
 ### Other
 • [[Potions|Potions]] <br/>
 
-### Integration & Compatibility
+### Mod Integration & Configurability
 • [[Tags|Tags]] <br/>
 • [[Recipes|Recipes]] <br/>
+• [[Jei|Jei]] <br/>
+• [[Config|Config]] <br/>
