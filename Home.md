@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/XcbaxZL.png)
 
-# Sully's Mod
+# Sully's Mod Wiki
 
-Sully's Mod aims to add interesting features while still keeping a vanilla feeling
-
+This Wiki serves you with all the information you need for Sully's Mod. <br/>
+Do note tho, this wiki will **only** support the content in the **newest released version**!
