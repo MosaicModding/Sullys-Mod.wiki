@@ -1,0 +1,27 @@
+Sully's Mod has many Tags, several own Tags but also many other Tags. <br/>
+
+# Sully's Mod Tags
+
+## Block Tags
+- `projectiles_bounce_on` <br/>
+• This Tag contains all Blocks on which Projectiles should bounce. <br/>
+
+## Entity Tags
+- `scares_tortoises` <br/>
+• This Tag contains all Mobs that cause the Tortoise to hide in its shell. <br/>
+
+- `attacks_baby_tortoises` <br/>
+• This Tag contains all Mobs that will attack a Baby Tortoise. <br/>
+
+- `cannot_bounce` <br/>
+• This Tag contains all Projectiles that should not bounce on Blocks in the `projectiles_bounce_on` Tag. <br/>
+
+- `cannot_be_flung` <br/>
+• This Tag contains all Projectiles that should not be flung via the Flinger Totem. <br/>
+
+## Item Tags
+- `tortoise_food` <br/>
+• This Tag contains all Items which can be used as Food for the Tortoise. <br/>
+
+# Forge Tags
+Forge has many Tags that are used for compatibility between Forge Mods.
