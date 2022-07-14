@@ -24,4 +24,11 @@ Sully's Mod has many Tags, several own Tags but also many other Tags. <br/>
 • This Tag contains all Items which can be used as Food for the Tortoise. <br/>
 
 # Forge Tags
-Forge has many Tags that are used for compatibility between Forge Mods.
+Forge has many Tags that are used for compatibility between Forge Mods. <br/>
+The Forge Tags Sully's Mod uses can be found here: [Forge Tags](https://github.com/Uraneptus/Sullys-Mod/tree/1.18.x/src/generated/resources/data/forge/tags)
+
+# Minecraft Tags
+Minecraft itself has several Tags Sully's Mod makes use of, those Tags can be found here: [Minecraft Tags](https://github.com/Uraneptus/Sullys-Mod/tree/1.18.x/src/generated/resources/data/minecraft/tags)
+
+# Quark Tags
+Sully's Mod currently only uses Quark Tags for Vertical Slabs, those Tags can be found here: [Quark Tags](https://github.com/Uraneptus/Sullys-Mod/tree/1.18.x/src/generated/resources/data/quark/tags)
