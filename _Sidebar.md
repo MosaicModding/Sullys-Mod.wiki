@@ -1,19 +1,20 @@
 ### [[Home|Home]]
 
 ### Blocks
-• [[Copper Buttons|Copper Buttons]] <br/>
-• [[Jade|jade]] <br/>
+- [[Copper Buttons|Copper Buttons]] <br/>
+- [[Jade|jade]] <br/>
 
 ### Entities
-• [[Lanternfish|Lanternfish]] <br/>
-• [[Tortoise|Tortoise]] <br/>
+- [[Lanternfish|Lanternfish]] <br/>
+- [[Tortoise|Tortoise]] <br/>
 
 ### Other
-• [[Potions|Potions]] <br/>
+- [[Potions|Potions]] <br/>
 
 ### Mod Integration & Configurability
-• [[Tags|Tags]] <br/>
-• [[Recipes|Recipes]] <br/>
-• [[Config|Config]] <br/>
-• [[JEI|JEI]] <br/>
-• [[Other Mods|Other Mods]] <br/>
+- [[Tags|Tags]] <br/>
+- [[Recipes|Recipes]] <br/>
+- [[Config|Config]] <br/>
+- [[Worldgen & Mob Spawning|Worldgen & Mob Spawning]]
+- [[JEI|JEI]] <br/>
+- [[Other Mods|Other Mods]] <br/>
