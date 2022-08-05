@@ -25,10 +25,10 @@ Sully's Mod has many Tags, several own Tags but also many other Tags. <br/>
 
 # Forge Tags
 Forge has many Tags that are used for compatibility between Forge Mods. <br/>
-The Forge Tags Sully's Mod uses can be found here: [Forge Tags](https://github.com/Uraneptus/Sullys-Mod/tree/1.18.x/src/generated/resources/data/forge/tags)
+The Forge Tags Sully's Mod uses can be found here: [Forge Tags](https://github.com/Uraneptus/Sullys-Mod/tree/1.19.x/src/generated/resources/data/forge/tags)
 
 # Minecraft Tags
-Minecraft itself has several Tags Sully's Mod makes use of, those Tags can be found here: [Minecraft Tags](https://github.com/Uraneptus/Sullys-Mod/tree/1.18.x/src/generated/resources/data/minecraft/tags)
+Minecraft itself has several Tags Sully's Mod makes use of, those Tags can be found here: [Minecraft Tags](https://github.com/Uraneptus/Sullys-Mod/tree/1.19.x/src/generated/resources/data/minecraft/tags)
 
 # Quark Tags
-Sully's Mod currently only uses Quark Tags for Vertical Slabs, those Tags can be found here: [Quark Tags](https://github.com/Uraneptus/Sullys-Mod/tree/1.18.x/src/generated/resources/data/quark/tags)
+Sully's Mod currently only uses Quark Tags for Vertical Slabs, those Tags can be found here: [Quark Tags](https://github.com/Uraneptus/Sullys-Mod/tree/1.19.x/src/generated/resources/data/quark/tags)
