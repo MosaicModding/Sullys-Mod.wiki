@@ -1,3 +1,4 @@
-# Contributors
+# Credits
 
-- LudoCrypt
+- LudoCrypt <br/>
+• `scour` Music Disc
