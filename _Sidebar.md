@@ -1,6 +1,7 @@
 # Sully's Mod Wiki
 
 ### [[Home|Home]]
+### [[Additional Credits | Additional Credits]]
 
 ### Blocks
 - [[Copper Buttons|Copper Buttons]] <br/>
