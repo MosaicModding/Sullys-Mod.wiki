@@ -1,6 +1,7 @@
 # Sully's Mod Wiki
 
 ### [[Home|Home]]
+### [[Credits | Credits]]
 
 ### Blocks
 - [[Copper Buttons|Copper Buttons]] <br/>
@@ -20,5 +21,3 @@
 - [Worldgen & Mob Spawning](https://github.com/Uraneptus/Sullys-Mod/wiki/Worldgen-&-Mob-Spawning)
 - [[JEI|JEI]] <br/>
 - [[Other Mods|Other Mods]] <br/>
-
-### [[Additional Credits | Additional Credits]]
