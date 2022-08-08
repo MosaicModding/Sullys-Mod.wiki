@@ -1,1 +1,3 @@
-Contributor
+# Contributors
+
+- LudoCrypt
