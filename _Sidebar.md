@@ -1,7 +1,5 @@
 # Wiki
 
-***
-
 ### [[Home|Home]]
 
 ### Blocks
