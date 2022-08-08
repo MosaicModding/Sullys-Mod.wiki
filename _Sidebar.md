@@ -15,6 +15,6 @@
 - [[Tags|Tags]] <br/>
 - [[Recipes|Recipes]] <br/>
 - [[Config|Config]] <br/>
-- [[Worldgen & Mob Spawning|Worldgen-&-Mob-Spawning]]
+- [Worldgen & Mob Spawning](https://github.com/Uraneptus/Sullys-Mod/wiki/Worldgen-&-Mob-Spawning)
 - [[JEI|JEI]] <br/>
 - [[Other Mods|Other Mods]] <br/>
