@@ -1,4 +1,4 @@
-Sully's Mod has many Tags, several own Tags but also many other Tags. <br/>
+Sully's Mod has many Tags, several own Tags but also other Tags for Compatibility with other mods or Minecraft itself. <br/>
 
 # Sully's Mod Tags
 
