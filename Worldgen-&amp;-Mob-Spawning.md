@@ -10,6 +10,7 @@ Ore generation is split into 3 files Configured Feature files, Placed Feature fi
 -Here is defined how `Jade Ore` is placed in the world, so things like the spawn range etc, you can find the file [here](https://github.com/Uraneptus/Sullys-Mod/tree/1.19.x/src/generated/resources/data/sullysmod/worldgen/placed_feature/jade_ore.json).
 - Biome Modifier files: <br/>
 -Here is defined in which Biomes `Jade Ore` can generate, you can find the file [here](https://github.com/Uraneptus/Sullys-Mod/blob/1.19.x/src/generated/resources/data/sullysmod/forge/biome_modifier/jade_ore.json). <br/>
+
 This Biome Modifier makes use of the `jade_generates_in` tag to define the Biome `Jade Ore` can spawn in. <br/>
 You can read more about Biome Tags [here](https://github.com/Uraneptus/Sullys-Mod/wiki/Tags#biome-tags).
 
