@@ -1,6 +1,6 @@
 # Core Team
 - **Sully:** _Art, Animations, Game Design, Sound Design_
-- **Uraneptus:** _Code, Additional Sound Design, Mod Icon/Banner, Mod Wiki_
+- **Uraneptus:** _Code, Additional Sound Design, Mod Icon/Banner, Documentation_
 - **MiteBeMana:** _Code, Additional Game Design_
 
 # Additional Credits
