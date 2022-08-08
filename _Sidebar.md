@@ -1,4 +1,4 @@
-# Wiki
+# Sully's Mod Wiki
 
 ### [[Home|Home]]
 
