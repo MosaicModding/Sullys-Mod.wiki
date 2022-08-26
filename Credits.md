@@ -6,6 +6,7 @@
 # Additional Credits
 - **LudoCrypt:** _Musician for the "scour" Music Disc_
 - **Ketok4321:** _Added Potion of Bad Luck_
+- **gohkenytp:** _Added a few tags for Alex's Mobs compat_
 
 # Translations
 
@@ -14,3 +15,4 @@
 | de_DE    |  Uraneptus   |
 | ru_RU    |  BardinTheDwarf |
 | en_PT    |  thelegitdolt |
+| he_IL    |  gohkenytp |
