@@ -16,3 +16,6 @@
 | ru_RU    |  BardinTheDwarf |
 | en_PT    |  thelegitdolt |
 | he_IL    |  gohkenytp |
+| pl_PL    |  jogurciQ |
+| uk_UA | unroman |
+| ja_JP | gohkenytp |
