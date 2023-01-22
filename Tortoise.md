@@ -1,6 +1,6 @@
 | <center> **Tortoise** </center> |
 | ------------------------------------- |
-| <p align="center"><img src="https://i.imgur.com/gJsoMN4.png"></p> |
+| <p align="center"><img src="https://i.imgur.com/KTn8zib.png"></p> |
 | **Health Points:** 30 (15x ![](https://i.imgur.com/g8QXngL.png)) |
 | **Behavior:** Passive |
 
