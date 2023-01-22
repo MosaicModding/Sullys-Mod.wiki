@@ -4,7 +4,7 @@
 - **MiteBeMana:** _Code, Additional Game Design_
 
 # Additional Credits
-- **LudoCrypt:** _Musician for the "scour" Music Disc_
+- **LudoCrypt:** _Musician for the "scour" Music Disc, Additional Code Assistance_
 - **Ketok4321:** _Added Potion of Bad Luck_
 - **gohkenytp:** _Added a few tags for Alex's Mobs compat_
 
