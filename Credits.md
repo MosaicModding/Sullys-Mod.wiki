@@ -20,3 +20,4 @@
 | uk_UA | unroman |
 | ja_JP | gohkenytp |
 | zh_CN | ChuijkYahus |
+| pt_BR | Feranogame |
