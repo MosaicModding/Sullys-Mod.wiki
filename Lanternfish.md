@@ -1,6 +1,6 @@
 | <center> **Lanternfish** </center> |
 | ------------------------------------- |
-| <p align="center"><img src="https://i.imgur.com/dnSGfVe.png"></p> |
+| <p align="center"><img src="https://i.imgur.com/mHx5LnM.png"></p> |
 | **Health Points:** 3 (![](https://i.imgur.com/g8QXngL.png)![](https://i.imgur.com/MMKtzUf.png)) |
 | **Behavior:** Passive |
 
