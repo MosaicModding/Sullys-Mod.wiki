@@ -27,9 +27,9 @@ All of these blocks have a Stair and Slab Variant. <br/>
 Another decoration block, the `Polished Chiseled Jade`, is crafted like this: <br/>
 `2x Polished Jade Brick Slabs` ---> `Polished Chiseled Jade`<br/>
 And the `Jade Totem` is crafted using `8x Polished Jade Shingles`.
-There also is a special version of this Totem, which is the [Flinger Totem](https://github.com/Uraneptus/Sullys-Mod/wiki/Blocks#flinger-totem).
+There also is a special version of this Totem, which is the [Flinger Totem](https://github.com/Uraneptus/Sullys-Mod/wiki/Jade#flinger-totem).
 
-All of these Polished Jade Blocks, except for the [Flinger Totem](https://github.com/Uraneptus/Sullys-Mod/wiki/Blocks#flinger-totem), have projectiles bounce off of them depending on the initial angle they were launched. <br/>
+All of these Polished Jade Blocks, except for the [Flinger Totem](https://github.com/Uraneptus/Sullys-Mod/wiki/Jade#flinger-totem), have projectiles bounce off of them depending on the initial angle they were launched. <br/>
 The Projectile does always bounce with a fix velocity of `0.5` (This will change in the Future) <br/>
 
 The `Polished Jade` Item can be used in a Brewingstand to create a `Potion of Luck`
