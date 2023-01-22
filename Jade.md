@@ -1,6 +1,3 @@
-| <center> **Jade** </center> |
-| ------------------------------------- |
-| <p align="center"><img src="https://i.imgur.com/r1t7tmF.gif"></p> |
 
 Jade is a new Ore you can find in your Minecraft World
 
@@ -30,10 +27,16 @@ And the `Jade Totem` is crafted using `8x Polished Jade Shingles`.
 There also is a special version of this Totem, which is the [Flinger Totem](https://github.com/Uraneptus/Sullys-Mod/wiki/Jade#flinger-totem).
 
 All of these Polished Jade Blocks, except for the [Flinger Totem](https://github.com/Uraneptus/Sullys-Mod/wiki/Jade#flinger-totem), have projectiles bounce off of them depending on the initial angle they were launched. <br/>
-The Projectile does always bounce with a fix velocity of `0.5` (This will change in the Future) <br/>
+The Projectile does always bounce with a fix velocity of `0.5`, except if you have activated `ENABLE_DYNAMIC_VELOCITY` in the mod's config. In that case the velocity will slowly decrease until the projectile stops bouncing. <br/>
 
 The `Polished Jade` Item can be used in a Brewingstand to create a `Potion of Luck`
 
 ## Flinger Totem
 When a Projectile is fired at the `Flinger Totem` on any side except for the front, the Projectile will shoot out of the front side of the block at the same velocity it was initially fired at the Totem  <br/>
 Here is a showcase of this mechanic: [Flinger Totem](https://youtu.be/bQULq2axF9M)
+
+## Scour Music Disc
+This disc can be found in Jungle temples. It plays music made by LudoCrypt, you can listen to the track here: [Scour](https://www.youtube.com/watch?v=VwtfdnQYRz4)
+
+## Jade Shield
+You can get this Shield by upgrading a `shield` with `polished_jade`to a `jade_shield` in the Smithing Table. The Jade Shield will also have projectiles bounce off of the shield depending on the initial angle they were launched.
