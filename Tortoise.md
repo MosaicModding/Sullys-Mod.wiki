@@ -24,3 +24,5 @@ After breeding the `Tortoise` will look for a place under a block of the `Leaves
 
 The `Tortoise` can be ridden by the Player but cannot be controlled. <br/>
 On death the `Tortoise` drops nothing.<br/>
+
+The `Tortoise` drops 2 Tortoise Scutes when fully grown up.<br/>
