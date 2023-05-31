@@ -2,6 +2,7 @@
 - **Sully:** _Art, Animations, Game Design, Sound Design_
 - **Uraneptus:** _Code, Additional Sound Design, Mod Icon/Banner, Documentation_
 - **MiteBeMana:** _Code, Additional Game Design_
+- **KekeCreations:** _Code_
 
 # Additional Credits
 - **LudoCrypt:** _Musician for the "scour" Music Disc, Additional Code Assistance_
