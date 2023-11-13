@@ -18,7 +18,8 @@
 - [[Tags|Tags]] <br/>
 - [[Recipes|Recipes]] <br/>
 - [[Config|Config]] <br/>
-- [Worldgen & Mob Spawning](https://github.com/Uraneptus/Sullys-Mod/wiki/Worldgen-&-Mob-Spawning)
+- [[Worldgen & Mob Spawning|Worldgen & Mob Spawning]]
+
 - [[JEI|JEI]] <br/>
 - [[Farmer's Delight | Farmers Delight]]
 - [[Other Mods|Other Mods]] <br/>
