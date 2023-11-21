@@ -2,7 +2,7 @@
 | ------------------------------------- |
 | <p align="center"><img src="https://cdn.discordapp.com/attachments/1007811236961992805/1176650024776650822/image.png?ex=656fa3bb&is=655d2ebb&hm=dd5f9ecb6e48ba4e2a2b8182323dd3503ac90f455dd5355348580f4a1ade6111&"></p> |
 | **Uses:** Can spin for 22 ticks when interacted with |
-| **Attack Damage:** 4 (2x ![](https://i.imgur.com/g8QXngL.png)) when spinning |
+| **Attack Damage:** 4 (2 ![](https://i.imgur.com/g8QXngL.png)) when spinning |
 
 The `Tortoise Shell` can only be interacted with if it isn't already spinning.
 
