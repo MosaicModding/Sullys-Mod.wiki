@@ -10,6 +10,7 @@
 ### Entities
 - [[Lanternfish|Lanternfish]] <br/>
 - [[Tortoise|Tortoise]] <br/>
+- [[Tortoise Shell|Tortoise Shell]] <br/>
 
 ### Other
 - [[Potions|Potions]] <br/>
