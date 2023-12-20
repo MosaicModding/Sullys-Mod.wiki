@@ -1,5 +1,6 @@
 Sully's Mod adds a new recipe type called **grindstone_polishing**, here you can find instructions on how to add your own recipe of this type
 
+# Old format
 ## Template
 ```
 {
@@ -21,7 +22,7 @@ Sully's Mod adds a new recipe type called **grindstone_polishing**, here you can
 # New format!
 As of version 2.4.1 the polishing recipe has a new format.
 
-## new template
+## New template
 ```
 {
   "type": "sullysmod:grindstone_polishing",

@@ -2,5 +2,7 @@
 
 # Sully's Mod Wiki
 
-This Wiki serves you with all the information you need for Sully's Mod. <br/>
-Do note tho, this wiki will **only** support the content in the **newest released version**!
+**Currently supported version: `3.1.0-beta`**
+
+This is the official Sully's Mod wiki, which provides you with all the information about the mod. <br/>
+If there is anything you can't find out using this wiki, get in contact with us on our discord: [Link](https://discord.gg/nuVuQ4v)
