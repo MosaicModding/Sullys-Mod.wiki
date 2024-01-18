@@ -1,4 +1,4 @@
-![](https://i.imgur.com/UCT5RVj.png)
+![](https://i.imgur.com/VO8jVDi.png)
 
 # Sully's Mod Wiki
 
