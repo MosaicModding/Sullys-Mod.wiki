@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/VO8jVDi.png)
 
-# Sully's Mod Wiki
+# Sully's Mod Wiki [Outdated, will be improved soon]
 
 **Currently supported version: `3.1.0-beta`**
 
